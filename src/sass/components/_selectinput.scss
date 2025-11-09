@@ -1,0 +1,16 @@
+.App-select-input {
+  width: 100%;
+
+  //placeholder
+  .ant-select-selection-placeholder {
+    display: flex;
+    align-items: center;
+    color: #000;
+  }
+}
+
+.ant-select-selector,
+:where(.css-dev-only-do-not-override-cbxldp).ant-select-single,
+.ant-select-single {
+  height: 42px !important;
+}

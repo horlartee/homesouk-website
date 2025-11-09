@@ -1,0 +1,372 @@
+.App__sell {
+  .App__sell--hero {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    text-align: center;
+
+    @media (max-width: 768px) {
+      min-height: 420px !important;
+      height: 100%;
+    }
+
+    .App__sell-hero-body {
+      padding: 0 1rem;
+      display: grid;
+      gap: 20px;
+
+      @media (max-width: 768px) {
+        gap: 10px;
+      }
+
+      h1 {
+        color: #fff;
+        font-size: 64px;
+        font-style: normal;
+        font-weight: 700;
+        line-height: 68px;
+        max-width: 749px;
+
+        @media (max-width: 768px) {
+          font-size: 40px;
+          line-height: 48px;
+        }
+      }
+
+      p {
+        color: #fff;
+        text-shadow: 10px 6px 8px rgba(0, 0, 0, 0.1);
+        font-size: 24px;
+        font-style: normal;
+        font-weight: 600;
+        line-height: 38px;
+
+        @media (max-width: 768px) {
+          font-size: 16px;
+          line-height: 24px;
+        }
+      }
+
+      .sell__listing-btn {
+        display: grid;
+        place-items: center;
+      }
+
+      a {
+        display: flex;
+        width: 231px;
+        height: 67px;
+        padding: 10px 0px 10px 10px;
+        justify-content: center;
+        align-items: center;
+        gap: 10px;
+        border-radius: 10px;
+        background: rgba(2, 73, 89, 0.8);
+        color: #fff;
+        font-size: 24px;
+        font-style: normal;
+        font-weight: 700;
+        line-height: normal;
+
+        @media (max-width: 768px) {
+          font-size: 16px;
+          line-height: 24px;
+          padding: 1rem 0.5rem;
+        }
+      }
+    }
+  }
+
+  .App__sell--easysell {
+    .App__sell--header {
+      text-align: center;
+      display: grid;
+      place-items: center;
+      gap: 16px;
+
+      h1 {
+        color: #024959;
+        font-size: 40px;
+        font-style: normal;
+        font-weight: 700;
+        line-height: 38px;
+
+        @media (max-width: 768px) {
+          font-size: 24px;
+          line-height: 24px;
+        }
+      }
+
+      p {
+        color: #000;
+        font-size: 24px;
+        font-style: normal;
+        font-weight: 600;
+        line-height: 38px;
+        text-align: center;
+        max-width: 968px;
+
+        @media (max-width: 768px) {
+          font-size: 16px;
+          line-height: 24px;
+        }
+      }
+    }
+
+    .App__sell--body {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: 20px;
+
+      .App__sell--body-item {
+        border-radius: 10px;
+        border: 1px solid #e2e8f0;
+        background: #fff;
+        box-shadow: 0px 0px 10px 0px rgba(0, 0, 0, 0.07),
+          0px 20px 25px -5px rgba(0, 0, 0, 0.1);
+
+        img {
+          width: 100%;
+        }
+
+        .App__sell--body-item-text {
+          padding: 16px;
+
+          h1 {
+            color: #0f172a;
+            font-size: 16px;
+            font-style: normal;
+            font-weight: 400;
+            line-height: 140%;
+          }
+
+          p {
+            color: #475569;
+            font-size: 14px;
+            font-style: normal;
+            font-weight: 400;
+            line-height: 140%;
+          }
+        }
+      }
+    }
+  }
+
+  .App__sell-layout {
+    background: rgba(88, 196, 175, 0.1);
+    margin-top: 6rem;
+
+    .App__sell-layout-body {
+      display: grid;
+      gap: 50px;
+      padding: 3rem 0;
+
+      .App__sellbody-item {
+        display: flex;
+        justify-content: space-between;
+        gap: 50px;
+
+        .App__sellbody-item-text {
+          max-width: 568px;
+          display: flex;
+          flex-direction: column;
+          gap: 30px;
+
+          h2 {
+            font-size: 32px;
+            font-style: normal;
+            font-weight: 700;
+            line-height: 38px;
+
+            @media (max-width: 768px) {
+              font-size: 24px;
+              line-height: 24px;
+            }
+          }
+
+          p {
+            color: #000;
+            font-size: 18px;
+            font-style: normal;
+            font-weight: 400;
+            line-height: 38px;
+
+            @media (max-width: 768px) {
+              font-size: 16px;
+              line-height: 24px;
+            }
+          }
+
+          a {
+            display: flex;
+            padding: 16px;
+            justify-content: center;
+            align-items: center;
+            border-radius: 5px;
+            border: 2px solid #58c4af;
+            background: #024959;
+            max-width: 280px;
+            color: #fff;
+            font-size: 24px;
+            font-style: normal;
+            font-weight: 700;
+            line-height: 24px;
+            letter-spacing: 0.5px;
+
+            @media (max-width: 768px) {
+              font-size: 16px;
+              line-height: 24px;
+              width: 100%;
+            }
+          }
+        }
+      }
+
+      .sellitem-one {
+        @media (max-width: 768px) {
+          flex-direction: column;
+        }
+      }
+
+      .sellitem-two {
+        @media (max-width: 768px) {
+          flex-direction: column-reverse;
+        }
+      }
+    }
+  }
+
+  .App__sell-experience--container {
+    .App__sell-experience {
+      display: grid;
+      gap: 20px;
+      place-items: center;
+      text-align: center;
+
+      h1 {
+        color: #024959;
+        font-size: 40px;
+        font-style: normal;
+        font-weight: 700;
+        line-height: 38px;
+
+        @media (max-width: 768px) {
+          font-size: 24px;
+          line-height: 24px;
+        }
+      }
+
+      p {
+        font-size: 24px;
+        font-style: normal;
+        font-weight: 600;
+        line-height: 38px;
+        max-width: 977px;
+
+        @media (max-width: 768px) {
+          font-size: 16px;
+          line-height: 24px;
+        }
+      }
+    }
+  }
+
+  .App__sell-partners {
+    background: rgba(2, 73, 89, 0.1);
+    margin: 2rem 0;
+    padding: 48px 0;
+  }
+
+  .App__sell-customers-feedback {
+    .App__sell-customers-body {
+      .App__sell-customers-header {
+        display: grid;
+        place-items: center;
+
+        h1 {
+          color: #024959;
+          font-size: 40px;
+          font-style: normal;
+          font-weight: 700;
+          line-height: 38px;
+
+          @media (max-width: 768px) {
+            font-size: 24px;
+            line-height: 24px;
+          }
+        }
+
+        p {
+          font-size: 16px;
+          font-style: normal;
+          font-weight: 600;
+          line-height: 38px;
+        }
+      }
+    }
+
+    .App__sell-customers--item {
+      display: flex;
+      gap: 20px;
+      margin-top: 4rem;
+
+      @media (max-width: 768px) {
+        flex-direction: column;
+      }
+
+      .App__sell-customers--item-card {
+        background: #fff;
+        box-shadow: 2px 1px 2px 0px rgba(0, 0, 0, 0.1);
+
+        .App__sell-customers--item-body {
+          padding: 16px;
+          display: grid;
+          gap: 15px;
+
+          h2 {
+            max-width: 347px;
+            color: #000;
+            font-size: 20px;
+            font-style: normal;
+            font-weight: 700;
+            line-height: 38px;
+
+            @media (max-width: 768px) {
+              font-size: 18px;
+              line-height: 24px;
+            }
+          }
+
+          p {
+            font-size: 16px;
+            font-style: normal;
+            font-weight: 400;
+            line-height: 32px;
+          }
+        }
+
+        .App__sell-customers--item-footer {
+          display: flex;
+          gap: 20px;
+          align-items: center;
+
+          .App__sell-customer-role {
+            h1 {
+              font-size: 16px;
+              font-style: normal;
+              font-weight: 700;
+            }
+
+            p {
+              font-size: 12px;
+              font-style: normal;
+              font-weight: 400;
+            }
+          }
+        }
+      }
+    }
+  }
+}

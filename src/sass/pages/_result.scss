@@ -1,0 +1,43 @@
+.App__results {
+  .App__results__header {
+    .App__result-btn {
+      button {
+        display: flex;
+        padding: 15px 35px;
+        align-items: flex-start;
+        gap: 12px;
+        border-radius: 10px;
+        border: 1px solid #282828;
+        color: #282828;
+        font-size: 20px;
+        font-style: normal;
+        font-weight: 700;
+        line-height: 30px;
+        margin-bottom: 0.5rem;
+      }
+
+      p {
+        color: #363a3d;
+        font-size: 24px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: normal;
+
+        @media (max-width: 768px) {
+          font-size: 18px;
+        }
+
+        span {
+          color: #024959;
+          font-weight: 600;
+        }
+      }
+    }
+  }
+
+  .App__results-body {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(301px, 1fr));
+    gap: 20px;
+  }
+}

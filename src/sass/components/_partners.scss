@@ -1,0 +1,10 @@
+.App__homepage__sponsors {
+  display: flex;
+  justify-content: center;
+  gap: 80px;
+  flex-wrap: wrap;
+
+  @media (max-width: 768px) {
+    gap: 40px;
+  }
+}

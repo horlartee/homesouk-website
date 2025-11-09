@@ -1,0 +1,99 @@
+.planscard {
+  width: 301px;
+  max-width: 100%;
+  min-height: 530px;
+  border-radius: 10px;
+  padding: 1.4rem;
+  position: relative;
+  cursor: pointer;
+
+  @media (max-width: 768px) {
+    width: 100%;
+  }
+
+  .planscard-body {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    height: 100%;
+
+    h6 {
+      color: #231d4f;
+      font-size: 36px;
+      font-style: normal;
+      font-weight: 700;
+      line-height: 46px;
+
+      span {
+        color: #848199;
+        font-size: 17px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: normal;
+      }
+    }
+
+    h5 {
+      color: #231d4f;
+      font-size: 28px;
+      font-style: normal;
+      font-weight: 400;
+      line-height: normal;
+    }
+
+    p {
+      color: #848199;
+      font-size: 15px;
+      font-style: normal;
+      font-weight: 400;
+      line-height: normal;
+    }
+
+    .planscard-features {
+      display: grid;
+      gap: 10px;
+      p {
+        display: flex;
+        align-items: center;
+        gap: 5px;
+
+        span {
+          width: 20px;
+          height: 20px;
+          background: #d3f8f0;
+          border-radius: 50%;
+          display: grid;
+          place-items: center;
+        }
+      }
+    }
+
+    .planscard-btn {
+      width: 100%;
+      display: flex;
+      justify-content: center;
+      align-items: flex-end;
+      margin-top: auto;
+
+      @media (max-width: 768px) {
+        margin-top: 2rem;
+      }
+
+      button {
+        width: 223.07px;
+        height: 48.717px;
+        padding: 10px 61px;
+        border-radius: 28px;
+
+        font-size: 15px;
+        font-style: normal;
+        font-weight: 700;
+        line-height: normal;
+        color: #58c4af;
+
+        border-radius: 24px;
+        background: #d3f8f0;
+      }
+    }
+  }
+}

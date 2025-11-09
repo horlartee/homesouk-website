@@ -1,0 +1,160 @@
+.App__contact {
+  margin-top: 10rem;
+
+  @media (max-width: 768px) {
+    margin-top: 5rem;
+  }
+  .App__contact--body {
+    display: flex;
+    justify-content: space-between;
+    gap: 2rem;
+    padding: 0 4rem;
+    margin-bottom: 6rem;
+
+    @media (max-width: 768px) {
+      flex-direction: column;
+      gap: 0;
+      padding: 0;
+    }
+
+    .App__contact-body-left {
+      min-height: 647px;
+      background: #024959;
+      border-radius: 10px;
+      width: 100%;
+      padding: 2rem;
+
+      @media (max-width: 768px) {
+        display: none;
+      }
+
+      .App__contact-body-left-header {
+        h1 {
+          color: #fff;
+          font-size: 28px;
+          font-style: normal;
+          font-weight: 600;
+          line-height: normal;
+        }
+
+        p {
+          color: #c9c9c9;
+          font-size: 18px;
+          font-style: normal;
+          font-weight: 400;
+          line-height: normal;
+
+          margin-top: 1rem;
+        }
+      }
+
+      .App__contact-body-left-body {
+        margin-top: 8rem;
+        display: grid;
+        gap: 50px;
+
+        h2 {
+          display: flex;
+          align-items: center;
+          gap: 1rem;
+
+          color: #fff;
+          font-size: 16px;
+          font-style: normal;
+          font-weight: 400;
+          line-height: normal;
+        }
+      }
+    }
+
+    .App__contact-body-right {
+      min-height: 647px;
+      width: 100%;
+
+      .App__contact-body-header {
+        text-align: center;
+        display: grid;
+        gap: 15px;
+
+        h1 {
+          color: #024959;
+          font-size: 40px;
+          font-style: normal;
+          font-weight: 700;
+          line-height: normal;
+
+          @media (max-width: 768px) {
+            font-size: 30px;
+          }
+        }
+
+        p {
+          color: #717171;
+          font-size: 18px;
+          font-style: normal;
+          font-weight: 500;
+          line-height: normal;
+
+          @media (max-width: 768px) {
+            font-size: 16px;
+          }
+        }
+      }
+
+      .App__contact-form {
+        margin-top: 3rem;
+        input,
+        textarea {
+          border-bottom: 1px solid #8d8d8d;
+          width: 100%;
+          outline: none;
+          resize: none;
+        }
+
+        label {
+          color: #8d8d8d;
+          font-size: 14px;
+          font-style: normal;
+          font-weight: 500;
+          line-height: 20px;
+        }
+        .App__form-group-top {
+          display: grid;
+          grid-template-columns: 1fr 1fr;
+          gap: 30px;
+          @media (max-width: 768px) {
+            grid-template-columns: 1fr;
+            gap: 0;
+          }
+        }
+
+        .App__form-message {
+          display: flex;
+          justify-content: flex-end;
+
+          button {
+            border-radius: 5px;
+            background: #024959;
+            box-shadow: 0px 0px 14px 0px rgba(0, 0, 0, 0.12);
+            display: inline-flex;
+            padding: 15px 48px;
+            align-items: flex-start;
+            gap: 10px;
+
+            color: #fff;
+            font-size: 16px;
+            font-style: normal;
+            font-weight: 500;
+            line-height: normal;
+
+            @media (max-width: 768px) {
+              padding: 15px 30px;
+              font-size: 14px;
+              width: 100%;
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,487 @@
+.App-buy__homepage {
+  .App-buy__homepage--hero {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    text-align: center;
+
+    @media (max-width: 768px) {
+      min-height: 620px !important;
+      height: 100%;
+      padding: 2rem 0;
+    }
+
+    .App-buy__hero-body {
+      padding: 0 1rem;
+      display: grid;
+      place-items: center;
+
+      h1 {
+        color: #fff;
+        font-size: 64px;
+        font-style: normal;
+        font-weight: 700;
+        line-height: 68px;
+        max-width: 905px;
+
+        @media (max-width: 768px) {
+          font-size: 40px;
+          line-height: 48px;
+        }
+      }
+
+      p {
+        color: #fff;
+        text-shadow: 10px 6px 8px rgba(0, 0, 0, 0.1);
+        font-size: 24px;
+        font-style: normal;
+        font-weight: 700;
+        line-height: 38px;
+
+        @media (max-width: 768px) {
+          font-size: 16px;
+          line-height: 24px;
+        }
+      }
+
+      .App-buy-btns {
+        display: flex;
+        justify-content: center;
+        gap: 1rem;
+
+        @media (max-width: 768px) {
+          flex-direction: column;
+          gap: 0.5rem;
+        }
+
+        button {
+          padding: 12px 24px;
+          border-radius: 4px;
+          font-size: 16px;
+          font-style: normal;
+          font-weight: 500;
+          line-height: 24px;
+
+          @media (max-width: 768px) {
+            width: 100%;
+          }
+        }
+
+        .App-buy-btns__rent {
+          background: #024959;
+          color: #fff;
+        }
+
+        .App-buy-btns__buy {
+          background: #fff;
+          color: #024959;
+        }
+      }
+
+      .App-buy__hero--filter-container {
+        border-radius: 25px;
+        background: rgba(2, 73, 89, 0.8);
+        padding: 40px;
+        width: 1080px;
+
+        @media (max-width: 1024px) {
+          width: 100%;
+          padding: 20px;
+        }
+
+        .App-buy__hero--filter-body {
+          background: #fff;
+          padding: 20px;
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+          gap: 10px;
+          border-radius: 10px;
+
+          @media (max-width: 768px) {
+            flex-direction: column;
+          }
+        }
+
+        label {
+          display: flex;
+          align-items: center;
+          gap: 10px;
+        }
+
+        button {
+          width: 110px;
+          padding: 10px;
+          color: #fff;
+          font-size: 12px;
+          font-style: normal;
+          font-weight: 700;
+          line-height: normal;
+          padding: 10px 20px;
+          border-radius: 10px;
+          border: 1px solid #024959;
+          background: rgba(2, 73, 89, 0.75);
+
+          @media (max-width: 768px) {
+            width: 100%;
+          }
+        }
+      }
+    }
+  }
+
+  .App-buy__experience-content {
+    display: grid;
+    place-items: center;
+    gap: 10px;
+    padding: 50px 0;
+
+    h1 {
+      color: #024959;
+      font-size: 40px;
+      font-style: normal;
+      font-weight: 700;
+      line-height: 38px;
+
+      @media (max-width: 768px) {
+        font-size: 24px;
+        line-height: 24px;
+      }
+    }
+
+    p {
+      color: #000;
+      font-size: 16px;
+      font-style: normal;
+      font-weight: 600;
+      line-height: 38px;
+
+      @media (max-width: 768px) {
+        font-size: 14px;
+        line-height: 24px;
+      }
+    }
+  }
+
+  .App-buy__explore {
+    background: rgba(88, 196, 175, 0.1);
+    padding: 3rem 0;
+    .App-buy-homes {
+      .App-buy__explore-header {
+        display: grid;
+        place-items: center;
+
+        h1 {
+          color: #024959;
+          font-size: 40px;
+          font-style: normal;
+          font-weight: 700;
+          line-height: 38px;
+
+          @media (max-width: 768px) {
+            font-size: 24px;
+            line-height: 24px;
+          }
+        }
+
+        p {
+          font-size: 24px;
+          font-style: normal;
+          font-weight: 400;
+          line-height: 38px;
+
+          @media (max-width: 768px) {
+            font-size: 16px;
+            line-height: 24px;
+          }
+        }
+      }
+
+      .App-buy__explore-cards {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(301px, 1fr));
+        gap: 20px;
+        padding: 20px 0;
+        margin-top: 2rem;
+      }
+
+      .App-buy__explore-btn {
+        display: grid;
+        place-items: center;
+        padding: 20px 0;
+        button {
+          display: flex;
+          width: 310px;
+          height: 69px;
+          justify-content: center;
+          align-items: center;
+          gap: 10px;
+          border-radius: 10px;
+          background: rgba(2, 73, 89, 0.75);
+
+          color: #fff;
+          font-size: 21px;
+          font-style: normal;
+          font-weight: 600;
+          line-height: normal;
+
+          @media (max-width: 768px) {
+            height: 49px;
+            font-size: 16px;
+          }
+        }
+      }
+    }
+  }
+
+  .App-buy--qualities {
+    padding: 40px 0;
+    margin-top: 2rem;
+    background: rgba(2, 73, 89, 0.15);
+
+    .App-buy-qualities__header {
+      text-align: center;
+      display: grid;
+      gap: 20px;
+
+      h1 {
+        color: #024959;
+        font-size: 40px;
+        font-style: normal;
+        font-weight: 700;
+        line-height: 38px;
+
+        @media (max-width: 768px) {
+          font-size: 24px;
+          line-height: 24px;
+        }
+      }
+
+      p {
+        color: #000;
+        font-size: 16px;
+        font-style: normal;
+        font-weight: 600;
+        line-height: 38px;
+
+        @media (max-width: 768px) {
+          font-size: 14px;
+          line-height: 24px;
+        }
+      }
+    }
+
+    .App-buy-qualities__body {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(301px, 1fr));
+      gap: 20px;
+
+      .App-buy-qualities__card {
+        border-radius: 14px;
+        border: 1px solid #fff;
+        background: rgba(255, 255, 255, 0.5);
+        display: flex;
+        //width: 370px;
+        margin-top: 2rem;
+        padding: 16px 16px 29px 16px;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+
+        &:hover {
+          background: #fff;
+          cursor: pointer;
+        }
+        .App-buy-qualities__card--image {
+          width: 100%;
+          height: 100%;
+          border-radius: 10px;
+          overflow: hidden;
+          img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+          }
+        }
+
+        h1 {
+          font-size: 20px;
+          font-style: normal;
+          font-weight: 700;
+          line-height: 28px;
+        }
+
+        p {
+          font-size: 12px;
+          font-style: normal;
+          font-weight: 400;
+          line-height: 20px;
+        }
+
+        .App-buy-qualities__card--body {
+          display: grid;
+          gap: 10px;
+        }
+      }
+    }
+  }
+
+  .App-buy-explorehomes {
+    .App-buy-explorehomes-header {
+      display: grid;
+      gap: 10px;
+      h1 {
+        color: #024959;
+        text-align: center;
+        font-size: 40px;
+        font-style: normal;
+        font-weight: 700;
+        line-height: 48px;
+
+        @media (max-width: 768px) {
+          font-size: 24px;
+          line-height: 24px;
+        }
+      }
+
+      p {
+        color: #889099;
+        text-align: center;
+        font-size: 20px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 28px;
+
+        @media (max-width: 768px) {
+          font-size: 16px;
+          line-height: 24px;
+        }
+      }
+    }
+  }
+
+  .App-buy-livingspace {
+    .livingspace__body {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      gap: 24px;
+      min-height: 381px;
+
+      h1 {
+        color: #fff;
+        font-size: 40px;
+        font-style: normal;
+        font-weight: 700;
+        line-height: 48px;
+
+        @media (max-width: 768px) {
+          font-size: 24px;
+          line-height: 24px;
+        }
+      }
+
+      p {
+        color: #edeff6;
+        font-size: 20px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 28px;
+
+        @media (max-width: 768px) {
+          font-size: 16px;
+          line-height: 24px;
+        }
+      }
+
+      a {
+        border-radius: 4px;
+        border: 1px solid #58c4af;
+        background: #58c4af;
+        display: inline-flex;
+        padding: 12px 24px;
+        align-items: flex-start;
+        gap: 10px;
+
+        color: #fff;
+
+        font-size: 16px;
+        font-style: normal;
+        font-weight: 500;
+        line-height: 24px;
+      }
+    }
+  }
+}
+
+/* Carousel */
+
+.explore__carousel {
+  -ms-overflow-style: none; /* IE and Edge */
+  scrollbar-width: none; /* Firefox */
+  &::-webkit-scrollbar {
+    display: none; /* Chrome, Safari, Opera*/
+  }
+}
+
+.explore__carousel-btn {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 1.4rem;
+
+  button {
+    display: flex;
+    padding: 10px;
+    align-items: flex-start;
+    gap: 10px;
+    border-radius: 4px;
+    background: #024959;
+  }
+}
+
+/* Slider content */
+
+.slider--content-body {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100%;
+  padding: 1rem;
+
+  .slider--content-header {
+    .slider-offer {
+      border-radius: 2px;
+      background: #024959;
+      display: inline-flex;
+      padding: 4px 12px;
+      gap: 10px;
+
+      p {
+        color: #fff;
+        font-size: 14.95px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 23.495px;
+      }
+    }
+  }
+
+  .slider--content-footer {
+    display: flex;
+    justify-content: space-between;
+    p {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      color: #fff;
+      font-size: 16px;
+      font-style: normal;
+      font-weight: 500;
+      line-height: 24px;
+    }
+  }
+}
